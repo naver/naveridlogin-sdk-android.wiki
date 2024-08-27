@@ -1,4 +1,4 @@
-### 네아로 SDK 가이드 (최신버전: v5.9.1)
+### 네아로 SDK 가이드 (최신버전: v5.10.0)
 > **[최신버전 가이드](https://github.com/naver/naveridlogin-sdk-android/wiki/%EC%B5%9C%EC%8B%A0%EB%B2%84%EC%A0%84-%EA%B0%80%EC%9D%B4%EB%93%9C)**
 - [v5.0.0 미만 가이드](https://github.com/naver/naveridlogin-sdk-android/wiki/v5.0.0-%EB%AF%B8%EB%A7%8C-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [v5.0.0 가이드](https://github.com/naver/naveridlogin-sdk-android/wiki/v5.0.0-%EA%B0%80%EC%9D%B4%EB%93%9C)
